@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonCoaching | Accueil professionnel</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: #333; background: #f9f9f9; }
+        header { background: #2c3e50; color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; text-decoration: none; margin-left: 15px; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: #3498db; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=1200') no-repeat center center/cover; height: 50vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .container { padding: 50px 5%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 30px; }
+        .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s; border-top: 5px solid #3498db; }
+        .card:hover { transform: translateY(-5px); }
+        .btn { background: #3498db; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 15px; font-weight: bold; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><strong>🚀 MonCoaching</strong></div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="coaching-vie.html">Vie</a>
+            <a href="coaching-business.html">Business</a>
+            <a href="gestion-stress.html">Stress</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Transformez votre potentiel en succès</h1>
+        <p>Découvrez mes programmes d'accompagnement spécialisés.</p>
+    </section>
+
+    <div class="container">
+        <h2>Mes Domaines d'Expertise</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Coaching de Vie</h3>
+                <p>Reprenez le contrôle de votre destin et trouvez votre voie.</p>
+                <a href="coaching-vie.html" class="btn">Découvrir</a>
+            </div>
+            <div class="card">
+                <h3>Coaching Business</h3>
+                <p>Stratégie, leadership et croissance pour entrepreneurs.</p>
+                <a href="coaching-business.html" class="btn">En savoir plus</a>
+            </div>
+            <div class="card">
+                <h3>Gestion du Stress</h3>
+                <p>Apprenez à rester serein et efficace sous pression.</p>
+                <a href="gestion-stress.html" class="btn">Voir les conseils</a>
+            </div>
+        </div>
+    </div>
+
+    <footer><p>&copy; 2026 MonCoaching - Mentions Légales</p></footer>
+</body>
+</html>
